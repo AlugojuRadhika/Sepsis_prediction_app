@@ -1,0 +1,20 @@
+{
+  "1": {
+    "id": "1",
+    "username": "virat",
+    "email": "virat@gmail.com",
+    "password": "9bba5c53a0545e0c80184b946153c9f58387e3bd1d4ee35740f29ac2e718b019",
+    "full_name": "virat",
+    "created_at": "2025-06-20T22:35:41.951157",
+    "last_login": "2025-06-21T01:25:10.536739"
+  },
+  "2": {
+    "id": "2",
+    "username": "AlugojuRadhika",
+    "email": "radhikaalugoju04@gmail.com",
+    "password": "ef797c8118f02dfb649607dd5d3f8c7623048c9c063d532cc95c5ed7a898a64f",
+    "full_name": "Alugoju Radhika",
+    "created_at": "2026-02-05T19:17:46.294853",
+    "last_login": "2026-02-11T13:55:59.164970"
+  }
+}
